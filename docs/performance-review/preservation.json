@@ -1,0 +1,140 @@
+[
+  {
+    "file": "assets/brand/logo_petit-marche_filled_web.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "d2a1513bbda3dd95e7c427c449f98224988e3281e90e3c06edaf399515b01ac0"
+  },
+  {
+    "file": "assets/images/Crisp Instagram icon on transparent background.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "1b3000ed0e3413b2ed314b8ac9c04c98d450ccb19f77ea033cff554715a60c70"
+  },
+  {
+    "file": "assets/images/latte-and-pumpkins.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "98eaeb321edb04e91a086ee01e088f9bb0495d14cb051665ee4987eefb08868e"
+  },
+  {
+    "file": "assets/images/iced-coffee-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "42213b60a9a18fec3fb0212db542124332272d17f5c2b426fd955caecbef6190"
+  },
+  {
+    "file": "assets/images/bagel-sandwich-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "3f7b818aec47e0533cdc083c046aac7abf70acb84cbc9e7282b350db637c70db"
+  },
+  {
+    "file": "assets/images/market-shelves-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "79e885b082f60ec4e91ece89c7afa6826ae63de58fd2e85aef5caffbc71f9615"
+  },
+  {
+    "file": "assets/images/produce-counter-updated.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "0d07f4c65f9abde4c8987bbddec515822ff90673a17819358b84a9fd775131a9"
+  },
+  {
+    "file": "assets/images/focaccia-on-display.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "ee8cec5a2bf046e08e4a3fd58a981bc14bbbb6d96e550ceacf75d1edf6222310"
+  },
+  {
+    "file": "assets/images/green-drink-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "d4fcd631e1e8bc90d3c00cf4d8efe94f671d34951398aa21df750707c23982c0"
+  },
+  {
+    "file": "assets/images/pantry-shelves-and-provisions.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "7ac182b6ac92bd170b1d62475f1b75341a5d3f89dcc1c61bf20da3a0d7e712cd"
+  },
+  {
+    "file": "assets/images/strawberry-tarts.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "c1b0b2b3d356580f5790024a6f91a8562344247a4d598eafae1340047e46373d"
+  },
+  {
+    "file": "assets/images/market-fridge-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "cad3dd347283124a24412ed48ef9c41e879fae54e0f102fe9e65ef60bee818ca"
+  },
+  {
+    "file": "assets/images/iced-drinks-on-table.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "a435877f65b86a5c9430736fa642ccfb3fce4d5217b5565288eb70f7e4c04256"
+  },
+  {
+    "file": "assets/images/salmon-bagel-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "eceffda68409f2e46cdedbc356564d9b46e597681238f9ca70a732e013391d45"
+  },
+  {
+    "file": "assets/images/assorted-pastry-tray.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "00a91c397a626c2a6a3d1e81d5699b4748bc427d141d5179e1d8fae4270fc100"
+  },
+  {
+    "file": "assets/images/sidewalk-sign-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "3fa853f6171055044d0c73ae10b867fad674f3d456253e7f15f3e8afdfddbfd9"
+  },
+  {
+    "file": "assets/images/bagel-sandwiches-outside.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "ff671bfcfc0154315e2639500328242b93c3e1aeb25b4d09f68d89bbd671aff6"
+  },
+  {
+    "file": "assets/images/red-drink-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "414a551d2f4a18eac15fbd9c03917cc16c607f6a32edff3dfa097f40f51b67d1"
+  },
+  {
+    "file": "assets/images/espresso-window-final.png",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "2b089dc3ad54c5bcfd076611d8af4006827aaf8a7c1ae8a8cf56283084cfc157"
+  },
+  {
+    "file": "assets/images/IMG_9471.jpg",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "6f60ac8b06e2af06b94d4c48b5c3fda2ced419c862e5e79e417da3687eaeb854"
+  },
+  {
+    "file": "css/styles.css",
+    "unchanged": true,
+    "comparison": "normalized line endings",
+    "sha256": "41de7357ea92c0ddced07e7e0eae64331110a2ed78ebaef552af73670faae3e2"
+  },
+  {
+    "file": "js/main.js",
+    "unchanged": true,
+    "comparison": "normalized line endings",
+    "sha256": "a6d6583d22313d8cdb361df23803cfc3ae38b6eb2f3edef378da99e430cb1bef"
+  },
+  {
+    "file": ".nojekyll",
+    "unchanged": true,
+    "comparison": "byte-for-byte",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

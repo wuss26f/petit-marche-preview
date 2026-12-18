@@ -1,0 +1,4 @@
+// Run with sharp available on Node's module path; no build step is required to serve the site.
+const fs=require('fs'),path=require('path'),sharp=require('sharp');
+const root=path.resolve(__dirname,'../..'),inventory=require('./image-inventory.json');
+(async()=>{for(const item of inventory){const lossless=item.original.includes('assets/brand/')||item.original.includes('Crisp Instagram');for(const output of item.outputs){const target=path.join(root,output.path);fs.mkdirSync(path.dirname(target),{recursive:true});await sharp(path.join(root,item.original)).resize({width:output.width,withoutEnlargement:true}).webp(lossless?{lossless:true,effort:6}:{quality:92,effort:6,smartSubsample:true}).toFile(target);}}console.log('Generated responsive images; originals and HTML preserved.');})().catch(e=>{console.error(e);process.exit(1);});

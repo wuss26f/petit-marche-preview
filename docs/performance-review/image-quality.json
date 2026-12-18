@@ -1,0 +1,102 @@
+[
+  {
+    "original": "assets/brand/logo_petit-marche_filled_web.png",
+    "output": "assets/brand/optimized/petit-marche-logo-1080.webp",
+    "psnr": 49.2657623351502
+  },
+  {
+    "original": "assets/images/Crisp Instagram icon on transparent background.png",
+    "output": "assets/brand/optimized/instagram-icon-132.webp",
+    "psnr": 43.984880862878946
+  },
+  {
+    "original": "assets/images/latte-and-pumpkins.jpg",
+    "output": "assets/images/optimized/latte-and-pumpkins-709.webp",
+    "psnr": 46.733210597052405
+  },
+  {
+    "original": "assets/images/iced-coffee-final.png",
+    "output": "assets/images/optimized/iced-coffee-final-1200.webp",
+    "psnr": 44.56592748907579
+  },
+  {
+    "original": "assets/images/bagel-sandwich-final.png",
+    "output": "assets/images/optimized/bagel-sandwich-final-1200.webp",
+    "psnr": 40.85128287786162
+  },
+  {
+    "original": "assets/images/market-shelves-final.png",
+    "output": "assets/images/optimized/market-shelves-final-1200.webp",
+    "psnr": 41.334838024093244
+  },
+  {
+    "original": "assets/images/produce-counter-updated.png",
+    "output": "assets/images/optimized/produce-counter-updated-921.webp",
+    "psnr": 42.62301302674136
+  },
+  {
+    "original": "assets/images/focaccia-on-display.jpg",
+    "output": "assets/images/optimized/focaccia-on-display-960.webp",
+    "psnr": 41.23123332452476
+  },
+  {
+    "original": "assets/images/green-drink-final.png",
+    "output": "assets/images/optimized/green-drink-final-960.webp",
+    "psnr": 43.45295320006704
+  },
+  {
+    "original": "assets/images/pantry-shelves-and-provisions.jpg",
+    "output": "assets/images/optimized/pantry-shelves-and-provisions-960.webp",
+    "psnr": 41.813975145489756
+  },
+  {
+    "original": "assets/images/strawberry-tarts.jpg",
+    "output": "assets/images/optimized/strawberry-tarts-960.webp",
+    "psnr": 42.034880357543486
+  },
+  {
+    "original": "assets/images/market-fridge-final.png",
+    "output": "assets/images/optimized/market-fridge-final-960.webp",
+    "psnr": 38.976661667959014
+  },
+  {
+    "original": "assets/images/iced-drinks-on-table.jpg",
+    "output": "assets/images/optimized/iced-drinks-on-table-480.webp",
+    "psnr": 43.0060726341093
+  },
+  {
+    "original": "assets/images/salmon-bagel-final.png",
+    "output": "assets/images/optimized/salmon-bagel-final-960.webp",
+    "psnr": 40.51635541362047
+  },
+  {
+    "original": "assets/images/assorted-pastry-tray.jpg",
+    "output": "assets/images/optimized/assorted-pastry-tray-480.webp",
+    "psnr": 41.520862884566405
+  },
+  {
+    "original": "assets/images/sidewalk-sign-final.png",
+    "output": "assets/images/optimized/sidewalk-sign-final-960.webp",
+    "psnr": 40.32517651436238
+  },
+  {
+    "original": "assets/images/bagel-sandwiches-outside.jpg",
+    "output": "assets/images/optimized/bagel-sandwiches-outside-512.webp",
+    "psnr": 43.31747857775006
+  },
+  {
+    "original": "assets/images/red-drink-final.png",
+    "output": "assets/images/optimized/red-drink-final-960.webp",
+    "psnr": 42.70232930278972
+  },
+  {
+    "original": "assets/images/espresso-window-final.png",
+    "output": "assets/images/optimized/espresso-window-final-960.webp",
+    "psnr": 40.23216665615269
+  },
+  {
+    "original": "assets/images/IMG_9471.jpg",
+    "output": "assets/images/optimized/IMG_9471-1200.webp",
+    "psnr": 40.218620155544045
+  }
+]

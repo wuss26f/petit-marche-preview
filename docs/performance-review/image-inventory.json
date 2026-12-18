@@ -1,0 +1,427 @@
+[
+  {
+    "original": "assets/brand/logo_petit-marche_filled_web.png",
+    "width": 3300,
+    "height": 2111,
+    "originalBytes": 224008,
+    "outputs": [
+      {
+        "path": "assets/brand/optimized/petit-marche-logo-540.webp",
+        "width": 540,
+        "bytes": 16306
+      },
+      {
+        "path": "assets/brand/optimized/petit-marche-logo-1080.webp",
+        "width": 1080,
+        "bytes": 35746
+      }
+    ]
+  },
+  {
+    "original": "assets/images/Crisp Instagram icon on transparent background.png",
+    "width": 1254,
+    "height": 1254,
+    "originalBytes": 1351765,
+    "outputs": [
+      {
+        "path": "assets/brand/optimized/instagram-icon-132.webp",
+        "width": 132,
+        "bytes": 17448
+      }
+    ]
+  },
+  {
+    "original": "assets/images/latte-and-pumpkins.jpg",
+    "width": 709,
+    "height": 1536,
+    "originalBytes": 90050,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/latte-and-pumpkins-480.webp",
+        "width": 480,
+        "bytes": 28474
+      },
+      {
+        "path": "assets/images/optimized/latte-and-pumpkins-709.webp",
+        "width": 709,
+        "bytes": 49572
+      }
+    ]
+  },
+  {
+    "original": "assets/images/iced-coffee-final.png",
+    "width": 1536,
+    "height": 864,
+    "originalBytes": 840713,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/iced-coffee-final-480.webp",
+        "width": 480,
+        "bytes": 17658
+      },
+      {
+        "path": "assets/images/optimized/iced-coffee-final-768.webp",
+        "width": 768,
+        "bytes": 33514
+      },
+      {
+        "path": "assets/images/optimized/iced-coffee-final-1200.webp",
+        "width": 1200,
+        "bytes": 63590
+      }
+    ]
+  },
+  {
+    "original": "assets/images/bagel-sandwich-final.png",
+    "width": 1536,
+    "height": 768,
+    "originalBytes": 1271114,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/bagel-sandwich-final-480.webp",
+        "width": 480,
+        "bytes": 32104
+      },
+      {
+        "path": "assets/images/optimized/bagel-sandwich-final-768.webp",
+        "width": 768,
+        "bytes": 70290
+      },
+      {
+        "path": "assets/images/optimized/bagel-sandwich-final-1200.webp",
+        "width": 1200,
+        "bytes": 136200
+      }
+    ]
+  },
+  {
+    "original": "assets/images/market-shelves-final.png",
+    "width": 1536,
+    "height": 1536,
+    "originalBytes": 2535394,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/market-shelves-final-480.webp",
+        "width": 480,
+        "bytes": 72648
+      },
+      {
+        "path": "assets/images/optimized/market-shelves-final-768.webp",
+        "width": 768,
+        "bytes": 149524
+      },
+      {
+        "path": "assets/images/optimized/market-shelves-final-1200.webp",
+        "width": 1200,
+        "bytes": 267726
+      }
+    ]
+  },
+  {
+    "original": "assets/images/produce-counter-updated.png",
+    "width": 921,
+    "height": 1536,
+    "originalBytes": 355741,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/produce-counter-updated-480.webp",
+        "width": 480,
+        "bytes": 130664
+      },
+      {
+        "path": "assets/images/optimized/produce-counter-updated-768.webp",
+        "width": 768,
+        "bytes": 243764
+      },
+      {
+        "path": "assets/images/optimized/produce-counter-updated-921.webp",
+        "width": 921,
+        "bytes": 306074
+      }
+    ]
+  },
+  {
+    "original": "assets/images/focaccia-on-display.jpg",
+    "width": 1512,
+    "height": 2016,
+    "originalBytes": 752770,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/focaccia-on-display-320.webp",
+        "width": 320,
+        "bytes": 59750
+      },
+      {
+        "path": "assets/images/optimized/focaccia-on-display-640.webp",
+        "width": 640,
+        "bytes": 184428
+      },
+      {
+        "path": "assets/images/optimized/focaccia-on-display-960.webp",
+        "width": 960,
+        "bytes": 341276
+      }
+    ]
+  },
+  {
+    "original": "assets/images/green-drink-final.png",
+    "width": 1536,
+    "height": 864,
+    "originalBytes": 865212,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/green-drink-final-320.webp",
+        "width": 320,
+        "bytes": 9026
+      },
+      {
+        "path": "assets/images/optimized/green-drink-final-640.webp",
+        "width": 640,
+        "bytes": 23742
+      },
+      {
+        "path": "assets/images/optimized/green-drink-final-960.webp",
+        "width": 960,
+        "bytes": 43862
+      }
+    ]
+  },
+  {
+    "original": "assets/images/pantry-shelves-and-provisions.jpg",
+    "width": 1512,
+    "height": 2016,
+    "originalBytes": 674752,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/pantry-shelves-and-provisions-320.webp",
+        "width": 320,
+        "bytes": 39766
+      },
+      {
+        "path": "assets/images/optimized/pantry-shelves-and-provisions-640.webp",
+        "width": 640,
+        "bytes": 125226
+      },
+      {
+        "path": "assets/images/optimized/pantry-shelves-and-provisions-960.webp",
+        "width": 960,
+        "bytes": 252086
+      }
+    ]
+  },
+  {
+    "original": "assets/images/strawberry-tarts.jpg",
+    "width": 1512,
+    "height": 2016,
+    "originalBytes": 495628,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/strawberry-tarts-320.webp",
+        "width": 320,
+        "bytes": 38560
+      },
+      {
+        "path": "assets/images/optimized/strawberry-tarts-640.webp",
+        "width": 640,
+        "bytes": 123006
+      },
+      {
+        "path": "assets/images/optimized/strawberry-tarts-960.webp",
+        "width": 960,
+        "bytes": 203210
+      }
+    ]
+  },
+  {
+    "original": "assets/images/market-fridge-final.png",
+    "width": 1536,
+    "height": 1097,
+    "originalBytes": 2183075,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/market-fridge-final-320.webp",
+        "width": 320,
+        "bytes": 35238
+      },
+      {
+        "path": "assets/images/optimized/market-fridge-final-640.webp",
+        "width": 640,
+        "bytes": 104476
+      },
+      {
+        "path": "assets/images/optimized/market-fridge-final-960.webp",
+        "width": 960,
+        "bytes": 195044
+      }
+    ]
+  },
+  {
+    "original": "assets/images/iced-drinks-on-table.jpg",
+    "width": 480,
+    "height": 640,
+    "originalBytes": 61296,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/iced-drinks-on-table-320.webp",
+        "width": 320,
+        "bytes": 30810
+      },
+      {
+        "path": "assets/images/optimized/iced-drinks-on-table-480.webp",
+        "width": 480,
+        "bytes": 55460
+      }
+    ]
+  },
+  {
+    "original": "assets/images/salmon-bagel-final.png",
+    "width": 1536,
+    "height": 864,
+    "originalBytes": 1203776,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/salmon-bagel-final-320.webp",
+        "width": 320,
+        "bytes": 15932
+      },
+      {
+        "path": "assets/images/optimized/salmon-bagel-final-640.webp",
+        "width": 640,
+        "bytes": 49208
+      },
+      {
+        "path": "assets/images/optimized/salmon-bagel-final-960.webp",
+        "width": 960,
+        "bytes": 94860
+      }
+    ]
+  },
+  {
+    "original": "assets/images/assorted-pastry-tray.jpg",
+    "width": 480,
+    "height": 640,
+    "originalBytes": 109733,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/assorted-pastry-tray-320.webp",
+        "width": 320,
+        "bytes": 47378
+      },
+      {
+        "path": "assets/images/optimized/assorted-pastry-tray-480.webp",
+        "width": 480,
+        "bytes": 99416
+      }
+    ]
+  },
+  {
+    "original": "assets/images/sidewalk-sign-final.png",
+    "width": 1536,
+    "height": 1536,
+    "originalBytes": 3291720,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/sidewalk-sign-final-320.webp",
+        "width": 320,
+        "bytes": 42872
+      },
+      {
+        "path": "assets/images/optimized/sidewalk-sign-final-640.webp",
+        "width": 640,
+        "bytes": 150828
+      },
+      {
+        "path": "assets/images/optimized/sidewalk-sign-final-960.webp",
+        "width": 960,
+        "bytes": 300904
+      }
+    ]
+  },
+  {
+    "original": "assets/images/bagel-sandwiches-outside.jpg",
+    "width": 512,
+    "height": 640,
+    "originalBytes": 65267,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/bagel-sandwiches-outside-320.webp",
+        "width": 320,
+        "bytes": 28104
+      },
+      {
+        "path": "assets/images/optimized/bagel-sandwiches-outside-512.webp",
+        "width": 512,
+        "bytes": 57346
+      }
+    ]
+  },
+  {
+    "original": "assets/images/red-drink-final.png",
+    "width": 1536,
+    "height": 864,
+    "originalBytes": 1050923,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/red-drink-final-320.webp",
+        "width": 320,
+        "bytes": 10208
+      },
+      {
+        "path": "assets/images/optimized/red-drink-final-640.webp",
+        "width": 640,
+        "bytes": 31448
+      },
+      {
+        "path": "assets/images/optimized/red-drink-final-960.webp",
+        "width": 960,
+        "bytes": 62510
+      }
+    ]
+  },
+  {
+    "original": "assets/images/espresso-window-final.png",
+    "width": 1536,
+    "height": 1536,
+    "originalBytes": 3352415,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/espresso-window-final-320.webp",
+        "width": 320,
+        "bytes": 45260
+      },
+      {
+        "path": "assets/images/optimized/espresso-window-final-640.webp",
+        "width": 640,
+        "bytes": 156232
+      },
+      {
+        "path": "assets/images/optimized/espresso-window-final-960.webp",
+        "width": 960,
+        "bytes": 304370
+      }
+    ]
+  },
+  {
+    "original": "assets/images/IMG_9471.jpg",
+    "width": 4032,
+    "height": 3024,
+    "originalBytes": 4398431,
+    "outputs": [
+      {
+        "path": "assets/images/optimized/IMG_9471-480.webp",
+        "width": 480,
+        "bytes": 76940
+      },
+      {
+        "path": "assets/images/optimized/IMG_9471-768.webp",
+        "width": 768,
+        "bytes": 184150
+      },
+      {
+        "path": "assets/images/optimized/IMG_9471-1200.webp",
+        "width": 1200,
+        "bytes": 422756
+      }
+    ]
+  }
+]

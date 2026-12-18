@@ -1,0 +1,818 @@
+[
+  {
+    "name": "desktop",
+    "run": 1,
+    "lcp": 1448,
+    "cls": 0.017616975308641977,
+    "lcpElement": "http://127.0.0.1:8026/assets/images/latte-and-pumpkins.jpg",
+    "initialBytes": 6704582,
+    "fullImageBytes": 25211892,
+    "initialRequests": [
+      {
+        "url": "styles.css",
+        "bytes": 9639
+      },
+      {
+        "url": "logo_petit-marche_filled_web.png",
+        "bytes": 224308
+      },
+      {
+        "url": "latte-and-pumpkins.jpg",
+        "bytes": 90350
+      },
+      {
+        "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+        "bytes": 1352065
+      },
+      {
+        "url": "main.js",
+        "bytes": 1956
+      },
+      {
+        "url": "iced-coffee-final.png",
+        "bytes": 841013
+      },
+      {
+        "url": "bagel-sandwich-final.png",
+        "bytes": 1271414
+      },
+      {
+        "url": "market-shelves-final.png",
+        "bytes": 2535694
+      },
+      {
+        "url": "produce-counter-updated.png",
+        "bytes": 356041
+      },
+      {
+        "url": "a-favicon.png",
+        "bytes": 8082
+      }
+    ],
+    "layout": {
+      "overflow": false,
+      "heroWidth": 480,
+      "frames": [
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        }
+      ],
+      "images": [
+        {
+          "url": "logo_petit-marche_filled_web.png",
+          "width": 3300,
+          "height": 2111
+        },
+        {
+          "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "url": "latte-and-pumpkins.jpg",
+          "width": 709,
+          "height": 1536
+        },
+        {
+          "url": "iced-coffee-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "bagel-sandwich-final.png",
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "url": "market-shelves-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "produce-counter-updated.png",
+          "width": 921,
+          "height": 1536
+        },
+        {
+          "url": "focaccia-on-display.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "green-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "pantry-shelves-and-provisions.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "strawberry-tarts.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "market-fridge-final.png",
+          "width": 1536,
+          "height": 1097
+        },
+        {
+          "url": "iced-drinks-on-table.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "salmon-bagel-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "assorted-pastry-tray.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "sidewalk-sign-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "bagel-sandwiches-outside.jpg",
+          "width": 512,
+          "height": 640
+        },
+        {
+          "url": "red-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "espresso-window-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "IMG_9471.jpg",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "desktop",
+    "run": 2,
+    "lcp": 1124,
+    "cls": 0.017616975308641977,
+    "lcpElement": "http://127.0.0.1:8026/assets/images/latte-and-pumpkins.jpg",
+    "initialBytes": 6704582,
+    "fullImageBytes": 25211892,
+    "initialRequests": [
+      {
+        "url": "styles.css",
+        "bytes": 9639
+      },
+      {
+        "url": "logo_petit-marche_filled_web.png",
+        "bytes": 224308
+      },
+      {
+        "url": "latte-and-pumpkins.jpg",
+        "bytes": 90350
+      },
+      {
+        "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+        "bytes": 1352065
+      },
+      {
+        "url": "main.js",
+        "bytes": 1956
+      },
+      {
+        "url": "iced-coffee-final.png",
+        "bytes": 841013
+      },
+      {
+        "url": "bagel-sandwich-final.png",
+        "bytes": 1271414
+      },
+      {
+        "url": "produce-counter-updated.png",
+        "bytes": 356041
+      },
+      {
+        "url": "market-shelves-final.png",
+        "bytes": 2535694
+      },
+      {
+        "url": "a-favicon.png",
+        "bytes": 8082
+      }
+    ],
+    "layout": {
+      "overflow": false,
+      "heroWidth": 480,
+      "frames": [
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        }
+      ],
+      "images": [
+        {
+          "url": "logo_petit-marche_filled_web.png",
+          "width": 3300,
+          "height": 2111
+        },
+        {
+          "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "url": "latte-and-pumpkins.jpg",
+          "width": 709,
+          "height": 1536
+        },
+        {
+          "url": "iced-coffee-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "bagel-sandwich-final.png",
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "url": "market-shelves-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "produce-counter-updated.png",
+          "width": 921,
+          "height": 1536
+        },
+        {
+          "url": "focaccia-on-display.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "green-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "pantry-shelves-and-provisions.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "strawberry-tarts.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "market-fridge-final.png",
+          "width": 1536,
+          "height": 1097
+        },
+        {
+          "url": "iced-drinks-on-table.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "salmon-bagel-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "assorted-pastry-tray.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "sidewalk-sign-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "bagel-sandwiches-outside.jpg",
+          "width": 512,
+          "height": 640
+        },
+        {
+          "url": "red-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "espresso-window-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "IMG_9471.jpg",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "run": 1,
+    "lcp": 1032,
+    "cls": 0,
+    "lcpElement": "http://127.0.0.1:8026/assets/images/latte-and-pumpkins.jpg",
+    "initialBytes": 3813092,
+    "fullImageBytes": 25211892,
+    "initialRequests": [
+      {
+        "url": "styles.css",
+        "bytes": 9639
+      },
+      {
+        "url": "logo_petit-marche_filled_web.png",
+        "bytes": 224308
+      },
+      {
+        "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+        "bytes": 1352065
+      },
+      {
+        "url": "latte-and-pumpkins.jpg",
+        "bytes": 90350
+      },
+      {
+        "url": "main.js",
+        "bytes": 1956
+      },
+      {
+        "url": "iced-coffee-final.png",
+        "bytes": 841013
+      },
+      {
+        "url": "bagel-sandwich-final.png",
+        "bytes": 1271414
+      },
+      {
+        "url": "a-favicon.png",
+        "bytes": 8082
+      }
+    ],
+    "layout": {
+      "overflow": false,
+      "heroWidth": 372,
+      "frames": [
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        }
+      ],
+      "images": [
+        {
+          "url": "logo_petit-marche_filled_web.png",
+          "width": 3300,
+          "height": 2111
+        },
+        {
+          "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "url": "latte-and-pumpkins.jpg",
+          "width": 709,
+          "height": 1536
+        },
+        {
+          "url": "iced-coffee-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "bagel-sandwich-final.png",
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "url": "market-shelves-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "produce-counter-updated.png",
+          "width": 921,
+          "height": 1536
+        },
+        {
+          "url": "focaccia-on-display.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "green-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "pantry-shelves-and-provisions.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "strawberry-tarts.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "market-fridge-final.png",
+          "width": 1536,
+          "height": 1097
+        },
+        {
+          "url": "iced-drinks-on-table.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "salmon-bagel-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "assorted-pastry-tray.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "sidewalk-sign-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "bagel-sandwiches-outside.jpg",
+          "width": 512,
+          "height": 640
+        },
+        {
+          "url": "red-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "espresso-window-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "IMG_9471.jpg",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "run": 2,
+    "lcp": 1028,
+    "cls": 0,
+    "lcpElement": "http://127.0.0.1:8026/assets/images/latte-and-pumpkins.jpg",
+    "initialBytes": 3813092,
+    "fullImageBytes": 25211892,
+    "initialRequests": [
+      {
+        "url": "styles.css",
+        "bytes": 9639
+      },
+      {
+        "url": "logo_petit-marche_filled_web.png",
+        "bytes": 224308
+      },
+      {
+        "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+        "bytes": 1352065
+      },
+      {
+        "url": "latte-and-pumpkins.jpg",
+        "bytes": 90350
+      },
+      {
+        "url": "main.js",
+        "bytes": 1956
+      },
+      {
+        "url": "iced-coffee-final.png",
+        "bytes": 841013
+      },
+      {
+        "url": "bagel-sandwich-final.png",
+        "bytes": 1271414
+      },
+      {
+        "url": "a-favicon.png",
+        "bytes": 8082
+      }
+    ],
+    "layout": {
+      "overflow": false,
+      "heroWidth": 372,
+      "frames": [
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        }
+      ],
+      "images": [
+        {
+          "url": "logo_petit-marche_filled_web.png",
+          "width": 3300,
+          "height": 2111
+        },
+        {
+          "url": "Crisp%20Instagram%20icon%20on%20transparent%20background.png",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "url": "latte-and-pumpkins.jpg",
+          "width": 709,
+          "height": 1536
+        },
+        {
+          "url": "iced-coffee-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "bagel-sandwich-final.png",
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "url": "market-shelves-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "produce-counter-updated.png",
+          "width": 921,
+          "height": 1536
+        },
+        {
+          "url": "focaccia-on-display.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "green-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "pantry-shelves-and-provisions.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "strawberry-tarts.jpg",
+          "width": 1512,
+          "height": 2016
+        },
+        {
+          "url": "market-fridge-final.png",
+          "width": 1536,
+          "height": 1097
+        },
+        {
+          "url": "iced-drinks-on-table.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "salmon-bagel-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "assorted-pastry-tray.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "url": "sidewalk-sign-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "bagel-sandwiches-outside.jpg",
+          "width": 512,
+          "height": 640
+        },
+        {
+          "url": "red-drink-final.png",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "url": "espresso-window-final.png",
+          "width": 1536,
+          "height": 1536
+        },
+        {
+          "url": "IMG_9471.jpg",
+          "width": 4032,
+          "height": 3024
+        }
+      ]
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "name": "desktop",
+    "layout": {
+      "overflow": false,
+      "columns": 3,
+      "background": "rgb(255, 255, 255)",
+      "font": "\"Courier New\", Courier, monospace",
+      "heroWidth": 1440,
+      "frames": [
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.328125,
+          "height": 282.984375
+        },
+        {
+          "width": 377.34375,
+          "height": 283
+        }
+      ],
+      "sources": [
+        "http://127.0.0.1:8027/assets/brand/optimized/petit-marche-logo-540.webp",
+        "http://127.0.0.1:8027/assets/brand/optimized/instagram-icon-132.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-banner-desktop-1512.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-coffee-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwich-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-shelves-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/produce-counter-updated-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/focaccia-on-display-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/green-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/pantry-shelves-and-provisions-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-tarts-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-fridge-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-drinks-on-table-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/salmon-bagel-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/assorted-pastry-tray-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/sidewalk-sign-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwiches-outside-512.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/red-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/espresso-window-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/IMG_9471-768.webp"
+      ]
+    },
+    "lightboxes": 6,
+    "errors": []
+  },
+  {
+    "name": "tablet",
+    "layout": {
+      "overflow": false,
+      "columns": 2,
+      "background": "rgb(255, 255, 255)",
+      "font": "\"Courier New\", Courier, monospace",
+      "heroWidth": 800,
+      "frames": [
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        },
+        {
+          "width": 356,
+          "height": 267
+        }
+      ],
+      "sources": [
+        "http://127.0.0.1:8027/assets/brand/optimized/petit-marche-logo-540.webp",
+        "http://127.0.0.1:8027/assets/brand/optimized/instagram-icon-132.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-banner-desktop-1200.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-coffee-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwich-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-shelves-final-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/produce-counter-updated-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/focaccia-on-display-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/green-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/pantry-shelves-and-provisions-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-tarts-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-fridge-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-drinks-on-table-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/salmon-bagel-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/assorted-pastry-tray-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/sidewalk-sign-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwiches-outside-512.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/red-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/espresso-window-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/IMG_9471-480.webp"
+      ]
+    },
+    "lightboxes": 6,
+    "errors": []
+  },
+  {
+    "name": "android",
+    "layout": {
+      "overflow": false,
+      "columns": 1,
+      "background": "rgb(255, 255, 255)",
+      "font": "\"Courier New\", Courier, monospace",
+      "heroWidth": 412,
+      "frames": [
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        },
+        {
+          "width": 372,
+          "height": 279
+        }
+      ],
+      "sources": [
+        "http://127.0.0.1:8027/assets/brand/optimized/petit-marche-logo-1080.webp",
+        "http://127.0.0.1:8027/assets/brand/optimized/instagram-icon-132.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-banner-mobile-1200.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-coffee-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwich-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-shelves-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/produce-counter-updated-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/focaccia-on-display-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/green-drink-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/pantry-shelves-and-provisions-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-tarts-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-fridge-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-drinks-on-table-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/salmon-bagel-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/assorted-pastry-tray-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/sidewalk-sign-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwiches-outside-512.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/red-drink-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/espresso-window-final-960.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/IMG_9471-768.webp"
+      ]
+    },
+    "lightboxes": 6,
+    "errors": []
+  },
+  {
+    "name": "small-phone",
+    "layout": {
+      "overflow": false,
+      "columns": 1,
+      "background": "rgb(255, 255, 255)",
+      "font": "\"Courier New\", Courier, monospace",
+      "heroWidth": 360,
+      "frames": [
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        },
+        {
+          "width": 320,
+          "height": 240
+        }
+      ],
+      "sources": [
+        "http://127.0.0.1:8027/assets/brand/optimized/petit-marche-logo-1080.webp",
+        "http://127.0.0.1:8027/assets/brand/optimized/instagram-icon-132.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-banner-mobile-800.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-coffee-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwich-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-shelves-final-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/produce-counter-updated-768.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/focaccia-on-display-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/green-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/pantry-shelves-and-provisions-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/strawberry-tarts-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/market-fridge-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/iced-drinks-on-table-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/salmon-bagel-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/assorted-pastry-tray-480.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/sidewalk-sign-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/bagel-sandwiches-outside-512.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/red-drink-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/espresso-window-final-640.webp",
+        "http://127.0.0.1:8027/assets/images/optimized/IMG_9471-768.webp"
+      ]
+    },
+    "lightboxes": 6,
+    "errors": []
+  }
+]

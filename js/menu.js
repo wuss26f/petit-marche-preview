@@ -24,7 +24,7 @@
     opener = link;
     image.src = link.href;
     image.alt = link.querySelector('img').alt;
-    document.querySelector('#viewer-title').textContent = `Menu page ${link.dataset.menuPage} of 3`;
+    document.querySelector('#viewer-title').textContent = `Menu page ${link.dataset.menuPage} of 2`;
     zoom = 1;
     dialog.showModal();
     document.body.classList.add('menu-open');

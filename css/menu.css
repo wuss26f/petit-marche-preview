@@ -1,7 +1,9 @@
-.menu-content { max-width: 900px; padding-block: 24px 48px; }
+.menu-content { max-width: 1180px; padding-block: 24px 48px; }
 .menu-content h1 { margin-top: 24px; color: var(--orange); }
 .menu-content .actions { margin-bottom: 36px; }
-.menu-sheet { margin: 0 0 40px; }
+.menu-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px; margin-bottom: 40px; }
+.menu-sheet { min-width: 0; margin: 0; }
+@media (max-width: 760px) { .menu-pages { grid-template-columns: 1fr; gap: 36px; } }
 .menu-preview { display: block; cursor: zoom-in; border: 1px solid var(--line); }
 .menu-preview img { width: 100%; height: auto; }
 .menu-viewer { width: calc(100vw - 24px); max-width: 1400px; height: calc(100dvh - 24px); max-height: none; padding: 12px; border: 1px solid var(--orange); background: #fff; color: var(--ink); }

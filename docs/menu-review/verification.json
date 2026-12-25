@@ -1,0 +1,158 @@
+[
+  {
+    "name": "desktop",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-1-640.webp",
+          "width": 576,
+          "height": 948,
+          "naturalWidth": 578,
+          "naturalHeight": 950
+        },
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-2-640.webp",
+          "width": 576,
+          "height": 948,
+          "naturalWidth": 578,
+          "naturalHeight": 950
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  },
+  {
+    "name": "desktop",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-1-640.webp",
+          "width": 576,
+          "height": 948,
+          "naturalWidth": 578,
+          "naturalHeight": 950
+        },
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-2-640.webp",
+          "width": 576,
+          "height": 948,
+          "naturalWidth": 578,
+          "naturalHeight": 950
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  },
+  {
+    "name": "android",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-1-1200.webp",
+          "width": 370,
+          "height": 609,
+          "naturalWidth": 372,
+          "naturalHeight": 612
+        },
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-2-1200.webp",
+          "width": 370,
+          "height": 609,
+          "naturalWidth": 372,
+          "naturalHeight": 612
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  },
+  {
+    "name": "android",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-1-1200.webp",
+          "width": 370,
+          "height": 609,
+          "naturalWidth": 372,
+          "naturalHeight": 612
+        },
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-2-1200.webp",
+          "width": 370,
+          "height": 609,
+          "naturalWidth": 372,
+          "naturalHeight": 612
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  },
+  {
+    "name": "small-phone",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-1-640.webp",
+          "width": 318,
+          "height": 523,
+          "naturalWidth": 320,
+          "naturalHeight": 526
+        },
+        {
+          "src": "http://127.0.0.1:8031/assets/menu/page-2-640.webp",
+          "width": 318,
+          "height": 523,
+          "naturalWidth": 320,
+          "naturalHeight": 526
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  },
+  {
+    "name": "small-phone",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-1-640.webp",
+          "width": 318,
+          "height": 523,
+          "naturalWidth": 320,
+          "naturalHeight": 526
+        },
+        {
+          "src": "http://127.0.0.1:8031/petit-marche-preview/assets/menu/page-2-640.webp",
+          "width": 318,
+          "height": 523,
+          "naturalWidth": 320,
+          "naturalHeight": 526
+        }
+      ]
+    },
+    "errors": [],
+    "checks": "2 pages, zoom, fit, keyboard, focus, PDF popup/hash/download, navigation, no homepage preview requests"
+  }
+]

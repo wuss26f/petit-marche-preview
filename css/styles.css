@@ -1,5 +1,5 @@
 /* Petit Marché — consolidated static site styles. Orange reference: color.png, #FF4E00. */
-:root { --paper: #fff; --ink: #111; --muted: #484848; --orange: #ff4e00; --pumpkin: #a4421c; --brown: #69432f; --gold: #a68a51; --line: #d8cbb5; }
+:root { --paper: #fff; --ink: #111; --muted: #484848; --orange: #ff4e00; --accent: #a4421c; --brown: #69432f; --gold: #a68a51; --line: #d8cbb5; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 'Courier New', Courier, monospace; }
@@ -27,9 +27,8 @@ nav a:hover { text-decoration: underline; }
 nav .instagram-logo { display: block; min-height: 0; line-height: 0; }
 .instagram-logo img { width: 44px; height: auto; }
 .instagram-group > a:last-child { min-height: 44px; }
-.seasonal-feature { position: relative; width: min(480px, 100%); aspect-ratio: 709 / 800; margin: 18px auto 0; overflow: hidden; }
-/* Display-only crop: original photo occupies rows 303–1103 of the 709×1536 screenshot. */
-.seasonal-feature img { position: absolute; top: -37.875%; left: 0; width: 100%; height: auto; max-width: none; }
+.hero-banner { display: block; width: 100%; height: clamp(340px, 46vw, 640px); overflow: hidden; }
+.hero-banner img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; }
 .storefront { margin: 28px 0 0; }
 .storefront img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; object-position: 50% 59%; }
 .intro { padding-block: 62px 66px; }
@@ -37,8 +36,8 @@ nav .instagram-logo { display: block; min-height: 0; line-height: 0; }
 .eyebrow::before { content: ''; width: 24px; height: 3px; background: var(--gold); flex-shrink: 0; }
 .intro-bottom { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .intro-bottom p { max-width: 64ch; margin: 0; }
-.button { display: inline-flex; justify-content: center; align-items: center; gap: 10px; border: 1px solid var(--pumpkin); color: var(--brown); padding: 12px 19px; min-height: 48px; font-size: 15px; font-weight: 700; text-decoration: none; flex-shrink: 0; }
-.button:hover { background: var(--pumpkin); color: var(--paper); }
+.button { display: inline-flex; justify-content: center; align-items: center; gap: 10px; border: 1px solid var(--accent); color: var(--brown); padding: 12px 19px; min-height: 48px; font-size: 15px; font-weight: 700; text-decoration: none; flex-shrink: 0; }
+.button:hover { background: var(--accent); color: var(--paper); }
 .section { border-top: 1px solid var(--line); padding-block: 66px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 32px; }
 .section-heading h2 { margin-bottom: 0; }
@@ -71,6 +70,8 @@ footer p { max-width: none; margin: 0; font-size: 13px; }
   .brand { width: min(420px, 100%); }
   nav { gap: 0 22px; margin-top: -4px; }
   nav a { font-size: 14px; }
+  .hero-banner { height: clamp(260px, 75vw, 380px); }
+  .hero-banner img { object-position: 62% 50%; }
   .storefront img { aspect-ratio: 4/3; object-position: 28% 62%; }
   .intro { padding-block: 38px 44px; }
   h1 { letter-spacing: -1px; }
@@ -87,41 +88,6 @@ footer p { max-width: none; margin: 0; font-size: 13px; }
 @media (max-width: 380px) { nav { gap: 0 18px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Scattered autumn accents — clear center, softened shapes, no mirrored clusters. */
-.harvest-symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
-.seasonal-display, .intro, .section, footer { position: relative; }
-.seasonal-display .seasonal-feature { margin-top: 12px; }
-.edge-accent { display: block; position: absolute; pointer-events: none; user-select: none; }
-.edge-accent * { stroke-linejoin: round; stroke-linecap: round; }
-.edge-photo-leaf { width: 42px; height: 48px; left: 0; top: -12px; rotate: -24deg; }
-.edge-photo-pumpkin { width: 54px; height: 45px; right: 0; bottom: -18px; rotate: 9deg; }
-.edge-section { width: 46px; height: 52px; top: -22px; background: #fff; }
-.edge-1 { right: 18px; rotate: 26deg; }
-.edge-2 { left: 7px; width: 34px; height: 46px; rotate: -16deg; }
-.edge-3 { right: 58px; width: 51px; height: 55px; rotate: -34deg; }
-.edge-4 { left: 25px; width: 63px; height: 53px; rotate: 7deg; }
-.edge-footer { width: 36px; height: 43px; right: 9px; top: -22px; rotate: 42deg; background: #fff; }
-@media (min-width: 1440px) {
- .edge-section { background: transparent; }
- .edge-1 { right: -100px; top: 25%; width: 66px; height: 75px; }
- .edge-2 { left: -82px; top: 64%; width: 40px; height: 55px; }
- .edge-3 { right: -103px; top: 70%; width: 57px; height: 66px; }
- .edge-4 { left: -116px; top: 12%; width: 90px; height: 75px; }
-}
-@media (max-width: 1000px) { .edge-photo-leaf, .edge-photo-pumpkin { display: none; } }
-@media (max-width: 760px) {
- .edge-section { width: 30px; height: 34px; top: -16px; }
- .edge-1 { right: 0; }
- .edge-2 { display: none; }
- .edge-3 { right: auto; left: 1px; }
- .edge-4 { width: 38px; height: 32px; left: auto; right: 8px; }
- .edge-footer { width: 25px; height: 29px; right: auto; left: 3px; top: -14px; }
-}
-@media (prefers-reduced-motion: no-preference) {
- .edge-photo-leaf { animation: edge-sway 8s ease-in-out 2; transform-origin: bottom center; }
- @keyframes edge-sway { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
-}
-
 /* Native modal dialog keeps the rest of the page inert while a photo is open. */
 .photo-lightbox { width: fit-content; max-width: calc(100vw - 32px); max-height: calc(100dvh - 32px); padding: 20px; border: 1px solid var(--line); background: #fff; color: var(--ink); overflow: auto; }
 .photo-lightbox::backdrop { background: rgb(0 0 0 / .75); }
@@ -130,3 +96,5 @@ footer p { max-width: none; margin: 0; font-size: 13px; }
 .lightbox-close { display: block; margin-left: auto; min-width: 88px; min-height: 44px; border: 1px solid var(--brown); padding: 8px 14px; background: #fff; color: var(--ink); font: inherit; cursor: pointer; }
 .lightbox-close:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 body.lightbox-open { overflow: hidden; }
+
+nav a[aria-current="page"], nav a[href="menu/"] { color: var(--orange); font-weight: bold; text-decoration: underline; }

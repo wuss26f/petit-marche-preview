@@ -96,3 +96,5 @@ footer p { max-width: none; margin: 0; font-size: 13px; }
 .lightbox-close { display: block; margin-left: auto; min-width: 88px; min-height: 44px; border: 1px solid var(--brown); padding: 8px 14px; background: #fff; color: var(--ink); font: inherit; cursor: pointer; }
 .lightbox-close:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 body.lightbox-open { overflow: hidden; }
+
+nav a[aria-current="page"], nav a[href="menu/"] { color: var(--orange); font-weight: bold; text-decoration: underline; }

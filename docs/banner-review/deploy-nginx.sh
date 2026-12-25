@@ -15,14 +15,14 @@ sudo nginx -t
 # A full backup preserves the existing production files, ownership and modes.
 sudo cp -a -- "$live" "$backup"
 sudo install -d -m 755 "$stage"
-# Derive an exact runtime manifest from HTML and its six original lightbox hrefs.
+# Derive an exact runtime manifest from both pages, previews, PDF and lightbox hrefs.
 # CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
 python3 - <<'PY' > /tmp/petit-marche-runtime-files.txt
 import re
 from pathlib import Path
-html=Path('index.html').read_text()
-files={'index.html','css/styles.css','js/main.js'}
-files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg)',html))
+html=Path('index.html').read_text() + Path('menu/index.html').read_text()
+files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/main.js','js/menu.js'}
+files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|pdf)',html))
 for file in sorted(files):
     assert Path(file).is_file(), file
     print(file)
@@ -34,15 +34,17 @@ done < /tmp/petit-marche-runtime-files.txt
 sudo chown -R root:root "$stage"
 sudo find "$stage" -type d -exec chmod 755 {} +
 sudo find "$stage" -type f -exec chmod 644 {} +
-# Assets first; HTML last. Only runtime files enter production.
+# Assets first; menu page next; homepage last. Only runtime files enter production.
+sudo install -d -m 755 "$live/assets" "$live/css" "$live/js" "$live/menu"
 sudo cp -R -- "$stage/assets/." "$live/assets/"
 sudo cp -R -- "$stage/css/." "$live/css/"
 sudo cp -R -- "$stage/js/." "$live/js/"
+sudo cp -- "$stage/menu/index.html" "$live/menu/index.html"
 sudo cp -- "$stage/index.html" "$live/index.html"
-sudo chown -R root:root "$live/assets" "$live/css" "$live/js"
+sudo chown -R root:root "$live/assets" "$live/css" "$live/js" "$live/menu"
 sudo chown root:root "$live/index.html"
-sudo find "$live/assets" "$live/css" "$live/js" -type d -exec chmod 755 {} +
-sudo find "$live/assets" "$live/css" "$live/js" -type f -exec chmod 644 {} +
+sudo find "$live/assets" "$live/css" "$live/js" "$live/menu" -type d -exec chmod 755 {} +
+sudo find "$live/assets" "$live/css" "$live/js" "$live/menu" -type f -exec chmod 644 {} +
 sudo chmod 755 "$live"
 sudo chmod 644 "$live/index.html"
 sudo restorecon -Rv "$live"

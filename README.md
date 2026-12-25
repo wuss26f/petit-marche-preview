@@ -23,7 +23,7 @@ Alternatively use python -m http.server 8000. Open http://localhost:8000. Ctrl+C
 - assets/images/optimized/: responsive high-quality WebP display sources. Original PNG/JPG files remain unchanged; the six lightboxes request their original JPGs only when opened.
 - .nojekyll: static hosting marker.
 
-No menu was supplied, so no menu or prices are published.
+The supplied original menu PDF is available at menu/.
 
 The original fonts/ and images/ directories are retained as legacy assets and are not referenced by the current page. Source archives and design references remain outside this clone, in the original working folder. ZIPs and reference/ are ignored. No deployment configuration was changed.
 
@@ -34,3 +34,5 @@ The header photo loads eagerly with high priority. Below-fold photos are lazy-lo
 The production site is hosted by Nginx at /var/www/petitmarcheflagstaff, from the server checkout /home/wuss26f/petit-marche-preview. GitHub Pages is not the production deployment. Follow docs/performance-review/deploy-nginx.sh to copy only runtime files with cp; never copy the repository root wholesale.
 
 The full-width strawberry-tart banner uses separate desktop/mobile crops of the supplied IMG_20261101_194431.jpg, with responsive WebP sources and eager/high-priority loading. Seasonal SVG decorations and their styles have been removed. Current review screenshots, checks, crop generation, and backup-first production instructions are in docs/banner-review/. Do not deploy review directories.
+
+Menu: menu/index.html displays all three original PDF pages (including its blank third page) using lossless responsive WebP previews. assets/menu/petit-menu-2026.pdf is the unchanged original. css/menu.css and js/menu.js load only on the menu page and provide an accessible enlargement dialog with zoom controls. Relative links support Nginx root hosting and GitHub Pages project paths. Review evidence is in docs/menu-review/; current deployment instructions remain docs/banner-review/deploy-nginx.sh and include menu runtime files.

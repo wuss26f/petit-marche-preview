@@ -19,17 +19,32 @@ sudo cp -a -- "$live" "$backup"
 printf 'Production backup: %s\n' "$backup"
 sudo install -d -m 755 "$stage"
 # Derive an exact runtime manifest from homepage assets and the /menu/ redirect fallback.
-# Includes responsive focaccia banner, bagel/coffee/tart cards and espresso-window Visit sources.
+# Includes responsive focaccia, centered intro bagel photo, bagel/coffee/tart cards and Visit window.
 # All website text now uses system Courier; no display-font download is required.
 # No .nojekyll is needed by Nginx.
 manifest=$(mktemp /tmp/petit-marche-runtime.XXXXXX)
 trap 'rm -f -- "$manifest"' EXIT
 python3 - <<'PY' > "$manifest"
 import re
+import hashlib
 from pathlib import Path
+from urllib.parse import urlsplit, parse_qs
 html=Path('index.html').read_text(encoding='utf-8') + Path('menu/index.html').read_text(encoding='utf-8')
-files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js'}
+# Retain the original PDF URL although its homepage buttons are removed.
+files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js',
+       'assets/menu/petit-menu-2026.pdf'}
 files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|pdf)',html))
+# Query-versioned stylesheet URLs map to real files; verify their cache hashes.
+for href in re.findall(r'<link rel="stylesheet" href="([^"]+)"', html):
+    parsed = urlsplit(href)
+    assert not parsed.scheme and not parsed.netloc, href
+    stylesheet = Path(parsed.path)
+    assert stylesheet.is_file(), href
+    files.add(parsed.path)
+    version = parse_qs(parsed.query).get('v', [None])[0]
+    if version:
+        digest = hashlib.sha256(stylesheet.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+        assert digest.startswith(version), 'Stylesheet cache version is stale: ' + href
 for file in sorted(files):
     assert Path(file).is_file(), file
     print(file)

@@ -1,6 +1,6 @@
 # Petit Marché website
 
-Static HTML/CSS/JavaScript site for Petit Marché in Flagstaff. No build step or external font download is required. Preview locally with `python -m http.server 8000`.
+Static HTML/CSS/JavaScript site for Petit Marché in Flagstaff. No build step or third-party font request is required. Preview locally with `python -m http.server 8000`.
 
 ## Current page
 
@@ -17,3 +17,5 @@ Production uses Nginx at /var/www/petitmarcheflagstaff, from /home/wuss26f/petit
 Current verification, full-page desktop/Android screenshots and exact runtime manifest are in docs/homepage-review/. Older docs/*-review/ directories retain historical evidence and checks for previous layouts and may no longer apply to the current page. No npm install is needed for hosting; optional verification scripts use separately installed playwright-core/Chromium, and image generation scripts use sharp.
 
 Current focaccia banner screenshots, crop generation, verification and deployment manifest are in docs/focaccia-banner-review/. The canceled pastry-background generation was never added to the website.
+
+Main headline and section headings use locally hosted Knewave in the existing brand orange. Body copy, navigation, card captions and supporting text keep their typewriter styling/colors. See assets/fonts/README.md for official sources and the bundled SIL OFL license. The font and its license are included by the backup-first cp deployment script. Current typography screenshots and verification are in docs/heading-review/.

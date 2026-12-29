@@ -33,7 +33,8 @@ nav .instagram-logo { display: block; min-height: 0; line-height: 0; }
 .hero-banner img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; }
 .storefront { margin: 28px 0 0; }
 .storefront img { width: 100%; height: auto; aspect-ratio: 1; }
-.intro { padding-block: 62px 66px; }
+.intro { padding-block: 62px 40px; }
+.intro-photo { width: min(440px, 100%); height: auto; margin: 36px auto 0; }
 .eyebrow { color: var(--brown); font-size: 12px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 700; display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
 .eyebrow::before { content: ''; width: 24px; height: 3px; background: var(--gold); flex-shrink: 0; }
 .intro-bottom { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
@@ -68,7 +69,8 @@ footer p { max-width: none; margin: 0; font-size: 13px; }
   .brand { width: min(420px, 100%); }
   nav { gap: 0 22px; margin-top: -4px; }
   nav a { font-size: 14px; }
-  .intro { padding-block: 38px 44px; }
+  .intro { padding-block: 38px 32px; }
+  .intro-photo { margin-top: 28px; }
   main h1, main h2 { letter-spacing: 0; }
   main h1 { font-size: clamp(32px, 4.7vw, 38px); letter-spacing: -1px; }
   .intro-bottom, .section-heading { display: block; }

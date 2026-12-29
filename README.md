@@ -33,6 +33,8 @@ The header photo loads eagerly with high priority. Below-fold photos are lazy-lo
 
 The production site is hosted by Nginx at /var/www/petitmarcheflagstaff, from the server checkout /home/wuss26f/petit-marche-preview. GitHub Pages is not the production deployment. Follow docs/performance-review/deploy-nginx.sh to copy only runtime files with cp; never copy the repository root wholesale.
 
-The full-width strawberry-tart banner uses separate desktop/mobile crops of the supplied IMG_20261101_194431.jpg, with responsive WebP sources and eager/high-priority loading. Seasonal SVG decorations and their styles have been removed. Current review screenshots, checks, crop generation, and backup-first production instructions are in docs/banner-review/. Do not deploy review directories.
+The centered pastry-tray banner uses the complete supplied IMG_20261101_194432.jpg rotated 90 degrees clockwise. Responsive WebP sources retain its natural 4:3 ratio without cropping or upscaling, with eager/high-priority loading. Seasonal SVG decorations and their styles have been removed. Current review screenshots, checks, crop generation, and backup-first production instructions are in docs/banner-review/. Do not deploy review directories.
 
 Menu: menu/index.html displays the first two original PDF pages side by side on desktop and stacked on mobile using lossless responsive WebP previews. assets/menu/petit-menu-2026.pdf is the unchanged original. css/menu.css and js/menu.js load only on the menu page and provide an accessible enlargement dialog with zoom controls. Relative links support Nginx root hosting and GitHub Pages project paths. Review evidence is in docs/menu-review/; current deployment instructions remain docs/banner-review/deploy-nginx.sh and include menu runtime files.
+
+Current pastry banner review, screenshots and reproducible rotation/encoding are in docs/pastry-banner-review/. The strawberry-tart photo remains in the bagel–coffee–tart content row.

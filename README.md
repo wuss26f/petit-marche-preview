@@ -18,4 +18,6 @@ Current verification, full-page desktop/Android screenshots and exact runtime ma
 
 Current focaccia banner screenshots, crop generation, verification and deployment manifest are in docs/focaccia-banner-review/. The canceled pastry-background generation was never added to the website.
 
-Main headline and section headings use locally hosted Knewave in the existing brand orange. Body copy, navigation, card captions and supporting text keep their typewriter styling/colors. See assets/fonts/README.md for official sources and the bundled SIL OFL license. The font and its license are included by the backup-first cp deployment script. Current typography screenshots and verification are in docs/heading-review/.
+Main headline and section headings use locally hosted Patrick Hand in the existing brand orange. Body copy, navigation, card captions and supporting text keep their typewriter styling/colors. See assets/fonts/README.md for official sources and the bundled SIL OFL license. The font and its license are included by the backup-first cp deployment script. Current typography screenshots and verification are in docs/heading-review/.
+
+The lighter upright headings use a restrained paper-mark fill clipped inside the text, with a solid-orange fallback. Main stylesheet URLs are versioned and font filenames content-hashed to bypass stale cached assets. Current close-ups, full desktop/Android screenshots, cache versions and checks are in docs/lighter-heading-review/.

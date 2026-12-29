@@ -29,7 +29,7 @@ import re
 from pathlib import Path
 html=Path('index.html').read_text(encoding='utf-8') + Path('menu/index.html').read_text(encoding='utf-8')
 files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js',
-       'assets/fonts/knewave-latin.woff2','assets/fonts/knewave-OFL.txt'}
+       'assets/fonts/patrick-hand-latin.ac5bc9033b25.woff2','assets/fonts/patrick-hand-OFL.txt'}
 files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|pdf)',html))
 for file in sorted(files):
     assert Path(file).is_file(), file

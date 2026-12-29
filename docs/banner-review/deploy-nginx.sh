@@ -16,7 +16,7 @@ sudo nginx -t
 sudo cp -a -- "$live" "$backup"
 sudo install -d -m 755 "$stage"
 # Derive an exact runtime manifest from homepage assets and the /menu/ redirect fallback.
-# Includes responsive pastry-tray banner and bagel, coffee and tart card sources.
+# Includes responsive pastry-tray banner, bagel/coffee/tart cards and espresso-window Visit sources.
 # CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
 python3 - <<'PY' > /tmp/petit-marche-runtime-files.txt
 import re

@@ -1,0 +1,596 @@
+[
+  {
+    "name": "desktop",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 131,
+            "y": 1635.640625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1635.640625,
+            "right": 707,
+            "bottom": 2583.328125,
+            "left": 131
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 733,
+            "y": 1635.640625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1635.640625,
+            "right": 1309,
+            "bottom": 2583.328125,
+            "left": 733
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-640.webp",
+          "rect": {
+            "x": 130,
+            "y": 3419.21875,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3419.21875,
+            "right": 504.65625,
+            "bottom": 3700.203125,
+            "left": 130
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 532.65625,
+            "y": 3419.21875,
+            "width": 374.671875,
+            "height": 281,
+            "top": 3419.21875,
+            "right": 907.328125,
+            "bottom": 3700.21875,
+            "left": 532.65625
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-640.webp",
+          "rect": {
+            "x": 935.328125,
+            "y": 3419.21875,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3419.21875,
+            "right": 1309.984375,
+            "bottom": 3700.203125,
+            "left": 935.328125
+          }
+        }
+      ],
+      "banner": {
+        "x": 400,
+        "y": 461,
+        "width": 640,
+        "height": 480,
+        "top": 461,
+        "right": 1040,
+        "bottom": 941,
+        "left": 400
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "desktop",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 131,
+            "y": 1635.640625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1635.640625,
+            "right": 707,
+            "bottom": 2583.328125,
+            "left": 131
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 733,
+            "y": 1635.640625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1635.640625,
+            "right": 1309,
+            "bottom": 2583.328125,
+            "left": 733
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-640.webp",
+          "rect": {
+            "x": 130,
+            "y": 3419.21875,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3419.21875,
+            "right": 504.65625,
+            "bottom": 3700.203125,
+            "left": 130
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 532.65625,
+            "y": 3419.21875,
+            "width": 374.671875,
+            "height": 281,
+            "top": 3419.21875,
+            "right": 907.328125,
+            "bottom": 3700.21875,
+            "left": 532.65625
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-640.webp",
+          "rect": {
+            "x": 935.328125,
+            "y": 3419.21875,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3419.21875,
+            "right": 1309.984375,
+            "bottom": 3700.203125,
+            "left": 935.328125
+          }
+        }
+      ],
+      "banner": {
+        "x": 400,
+        "y": 461,
+        "width": 640,
+        "height": 480,
+        "top": 461,
+        "right": 1040,
+        "bottom": 941,
+        "left": 400
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1391.609375,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1391.609375,
+            "right": 391,
+            "bottom": 2000.5625,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 2071.5625,
+            "width": 370,
+            "height": 608.953125,
+            "top": 2071.5625,
+            "right": 391,
+            "bottom": 2680.515625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 3696.90625,
+            "width": 372,
+            "height": 279,
+            "top": 3696.90625,
+            "right": 392,
+            "bottom": 3975.90625,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-768.webp",
+          "rect": {
+            "x": 20,
+            "y": 4099.484375,
+            "width": 372,
+            "height": 279,
+            "top": 4099.484375,
+            "right": 392,
+            "bottom": 4378.484375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 4529.25,
+            "width": 372,
+            "height": 279,
+            "top": 4529.25,
+            "right": 392,
+            "bottom": 4808.25,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 390,
+        "width": 412,
+        "height": 309,
+        "top": 390,
+        "right": 412,
+        "bottom": 699,
+        "left": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1391.609375,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1391.609375,
+            "right": 391,
+            "bottom": 2000.5625,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 2071.5625,
+            "width": 370,
+            "height": 608.953125,
+            "top": 2071.5625,
+            "right": 391,
+            "bottom": 2680.515625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 3696.90625,
+            "width": 372,
+            "height": 279,
+            "top": 3696.90625,
+            "right": 392,
+            "bottom": 3975.90625,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-768.webp",
+          "rect": {
+            "x": 20,
+            "y": 4099.484375,
+            "width": 372,
+            "height": 279,
+            "top": 4099.484375,
+            "right": 392,
+            "bottom": 4378.484375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 4529.25,
+            "width": 372,
+            "height": 279,
+            "top": 4529.25,
+            "right": 392,
+            "bottom": 4808.25,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 390,
+        "width": 412,
+        "height": 309,
+        "top": 390,
+        "right": 412,
+        "bottom": 699,
+        "left": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "small-phone",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1376.828125,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1376.828125,
+            "right": 339,
+            "bottom": 1900.03125,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1971.03125,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1971.03125,
+            "right": 339,
+            "bottom": 2494.234375,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 3500.515625,
+            "width": 320,
+            "height": 240,
+            "top": 3500.515625,
+            "right": 340,
+            "bottom": 3740.515625,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 20,
+            "y": 3864.09375,
+            "width": 320,
+            "height": 240,
+            "top": 3864.09375,
+            "right": 340,
+            "bottom": 4104.09375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 4254.859375,
+            "width": 320,
+            "height": 240,
+            "top": 4254.859375,
+            "right": 340,
+            "bottom": 4494.859375,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 356.4375,
+        "width": 360,
+        "height": 270,
+        "top": 356.4375,
+        "right": 360,
+        "bottom": 626.4375,
+        "left": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "small-phone",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1376.828125,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1376.828125,
+            "right": 339,
+            "bottom": 1900.03125,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1971.03125,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1971.03125,
+            "right": 339,
+            "bottom": 2494.234375,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 3500.515625,
+            "width": 320,
+            "height": 240,
+            "top": 3500.515625,
+            "right": 340,
+            "bottom": 3740.515625,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 20,
+            "y": 3864.09375,
+            "width": 320,
+            "height": 240,
+            "top": 3864.09375,
+            "right": 340,
+            "bottom": 4104.09375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 4254.859375,
+            "width": 320,
+            "height": 240,
+            "top": 4254.859375,
+            "right": 340,
+            "bottom": 4494.859375,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 356.4375,
+        "width": 360,
+        "height": 270,
+        "top": 356.4375,
+        "right": 360,
+        "bottom": 626.4375,
+        "left": 0
+      }
+    },
+    "errors": []
+  }
+]

@@ -1,38 +1,17 @@
 # Petit Marché website
 
-Static HTML/CSS website for Petit Marché in Flagstaff. No framework, build step, or external font download is required. A small JavaScript file provides the gallery lightbox.
+Static HTML/CSS/JavaScript site for Petit Marché in Flagstaff. No build step or external font download is required. Preview locally with `python -m http.server 8000`.
 
-## Local preview
+## Current page
 
-From this repository folder run:
+index.html contains navigation, the complete clockwise-rotated pastry-tray banner, introduction, Menu, About, the three-photo Coffee, food & provisions section, and contact information, in that order. Menu links target #menu. menu/index.html is only a lightweight relative redirect fallback to ../#menu; it also works on GitHub Pages project paths and with JavaScript disabled.
 
-```sh
-py -m http.server 8000
-```
+The homepage menu displays only pages 1 and 2, with equal side-by-side desktop columns and vertically stacked mobile pages. Full uncropped page previews are responsive lossless WebPs with lazy loading and dimensions. Open PDF and Download PDF use the unchanged supplied original (including its blank third page). css/menu.css and js/menu.js provide the native enlargement dialog, zoom controls, Fit, scrolling, Escape, and focus return. The original large gallery, its dialog, CSS and js/main.js handlers are removed. The three-photo row has no enlargement links.
 
-Alternatively use python -m http.server 8000. Open http://localhost:8000. Ctrl+C stops the server.
+The pastry banner displays the entire supplied photo rotated 90 degrees clockwise, at its natural 4:3 ratio, max-width 640px without upscaling. Existing branding, white background, system Courier typography, About and contact copy remain. The photo row uses bagel, cream-topped coffee, strawberry tarts in that order on all screens with equal 4:3 cover frames. Image source files are retained; only referenced responsive sources load.
 
-## Active files
+## Deployment and review
 
-- index.html: page content, responsive tart banner, navigation, and contact links.
-- js/main.js: native dialog lightbox for the six new gallery JPGs, with close, Escape, and focus handling.
-- css/styles.css: responsive styles, system Courier typography, and reduced-motion-aware accents.
-- assets/brand/: original official orange logo and favicon; optimized/ contains lossless transparent WebP logo and Instagram sources.
-- assets/images/: nine corrected *-final.png photos, IMG_9471.jpg storefront, archived latte-and-pumpkins.jpg photo, produce-counter-updated.png, and the Instagram icon.
-- assets/fonts/: font notes; the site uses Courier New, Courier, monospace.
-- assets/images/optimized/: responsive high-quality WebP display sources. Original PNG/JPG files remain unchanged; the six lightboxes request their original JPGs only when opened.
-- .nojekyll: static hosting marker.
+Production uses Nginx at /var/www/petitmarcheflagstaff, from /home/wuss26f/petit-marche-preview. GitHub merges do not deploy production. Current backup-first cp instructions are in docs/banner-review/deploy-nginx.sh: copy only referenced runtime assets, both HTML files (homepage plus redirect fallback), CSS and js/menu.js; set permissions and restorecon. Review artifacts, .git and development tools are excluded. Optional HTTP redirect guidance is separately documented in docs/homepage-review/optional-nginx-redirect.md; it is unnecessary for the static fallback.
 
-The supplied original menu PDF is available at menu/.
-
-The original fonts/ and images/ directories are retained as legacy assets and are not referenced by the current page. Source archives and design references remain outside this clone, in the original working folder. ZIPs and reference/ are ignored. No deployment configuration was changed.
-
-The gallery includes six unedited JPG copies: focaccia-on-display.jpg, strawberry-tarts.jpg, assorted-pastry-tray.jpg, bagel-sandwiches-outside.jpg, iced-drinks-on-table.jpg, and pantry-shelves-and-provisions.jpg. Every gallery photo uses an equal 4:3 cover frame with an individual focal position; the lightbox shows the complete uncropped JPG. The gallery has three desktop columns, two tablet columns, and one column on phones up to 480px.
-
-The header photo loads eagerly with high priority. Below-fold photos are lazy-loaded with responsive sources and explicit dimensions. CSS, typography, crops, content, and interactions are unchanged. Performance evidence, screenshots, reproducible image generation, and Nginx deployment commands are in docs/performance-review/. That directory is review material, not part of the live site.
-
-The production site is hosted by Nginx at /var/www/petitmarcheflagstaff, from the server checkout /home/wuss26f/petit-marche-preview. GitHub Pages is not the production deployment. Follow docs/performance-review/deploy-nginx.sh to copy only runtime files with cp; never copy the repository root wholesale.
-
-The full-width strawberry-tart banner uses separate desktop/mobile crops of the supplied IMG_20261101_194431.jpg, with responsive WebP sources and eager/high-priority loading. Seasonal SVG decorations and their styles have been removed. Current review screenshots, checks, crop generation, and backup-first production instructions are in docs/banner-review/. Do not deploy review directories.
-
-Menu: menu/index.html displays the first two original PDF pages side by side on desktop and stacked on mobile using lossless responsive WebP previews. assets/menu/petit-menu-2026.pdf is the unchanged original. css/menu.css and js/menu.js load only on the menu page and provide an accessible enlargement dialog with zoom controls. Relative links support Nginx root hosting and GitHub Pages project paths. Review evidence is in docs/menu-review/; current deployment instructions remain docs/banner-review/deploy-nginx.sh and include menu runtime files.
+Current verification, full-page desktop/Android screenshots and exact runtime manifest are in docs/homepage-review/. Older docs/*-review/ directories retain historical evidence and checks for previous layouts and may no longer apply to the current page. No npm install is needed for hosting; optional verification scripts use separately installed playwright-core/Chromium, and image generation scripts use sharp.

@@ -16,6 +16,7 @@ sudo nginx -t
 sudo cp -a -- "$live" "$backup"
 sudo install -d -m 755 "$stage"
 # Derive an exact runtime manifest from both pages, previews, PDF and lightbox hrefs.
+# Includes responsive bagel, coffee and tart card sources referenced in index.html.
 # CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
 python3 - <<'PY' > /tmp/petit-marche-runtime-files.txt
 import re

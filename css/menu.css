@@ -3,7 +3,9 @@
 .menu-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px; }
 .menu-sheet { min-width: 0; margin: 0; }
 @media (max-width: 760px) { .menu-pages { grid-template-columns: 1fr; gap: 36px; } }
-.menu-preview { display: block; cursor: zoom-in; border: 1px solid var(--line); }
+.menu-preview { display: block; position: relative; cursor: zoom-in; border: 1px solid #111; }
+/* A single quiet, uneven pencil line outside the clean inner frame. */
+.menu-preview::before { content: ''; position: absolute; inset: -8px; pointer-events: none; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M7%205%20C141%203%20226%207%20304%205%20S501%204%20591%206%20Q595%206%20594%2012%20C596%20174%20592%20251%20595%20341%20S592%20548%20594%20660%20S596%20877%20593%20989%20Q593%20995%20587%20994%20C435%20996%20384%20992%20292%20995%20S101%20992%209%20994%20Q4%20994%205%20987%20C3%20819%207%20739%205%20640%20S7%20427%204%20330%20S6%20126%205%2012%20Q4%206%207%205%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23ff4e00%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20vector-effect%3D%22non-scaling-stroke%22%2F%3E%3C%2Fsvg%3E") center / 100% 100% no-repeat; }
 .menu-preview img { width: 100%; height: auto; }
 .menu-viewer { width: calc(100vw - 24px); max-width: 1400px; height: calc(100dvh - 24px); max-height: none; padding: 12px; border: 1px solid var(--orange); background: #fff; color: var(--ink); }
 .menu-viewer[open] { display: flex; flex-direction: column; }

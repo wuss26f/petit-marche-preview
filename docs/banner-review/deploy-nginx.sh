@@ -19,7 +19,7 @@ sudo cp -a -- "$live" "$backup"
 printf 'Production backup: %s\n' "$backup"
 sudo install -d -m 755 "$stage"
 # Derive an exact runtime manifest from homepage assets and the /menu/ redirect fallback.
-# Includes responsive pastry-tray banner, bagel/coffee/tart cards and espresso-window Visit sources.
+# Includes responsive focaccia banner, bagel/coffee/tart cards and espresso-window Visit sources.
 # CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
 manifest=$(mktemp /tmp/petit-marche-runtime.XXXXXX)
 trap 'rm -f -- "$manifest"' EXIT

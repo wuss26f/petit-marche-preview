@@ -20,14 +20,16 @@ printf 'Production backup: %s\n' "$backup"
 sudo install -d -m 755 "$stage"
 # Derive an exact runtime manifest from homepage assets and the /menu/ redirect fallback.
 # Includes responsive focaccia banner, bagel/coffee/tart cards and espresso-window Visit sources.
-# CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
+# The display font and its license are explicit runtime files; body text uses system Courier.
+# No .nojekyll is needed by Nginx.
 manifest=$(mktemp /tmp/petit-marche-runtime.XXXXXX)
 trap 'rm -f -- "$manifest"' EXIT
 python3 - <<'PY' > "$manifest"
 import re
 from pathlib import Path
 html=Path('index.html').read_text(encoding='utf-8') + Path('menu/index.html').read_text(encoding='utf-8')
-files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js'}
+files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js',
+       'assets/fonts/knewave-latin.woff2','assets/fonts/knewave-OFL.txt'}
 files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|pdf)',html))
 for file in sorted(files):
     assert Path(file).is_file(), file

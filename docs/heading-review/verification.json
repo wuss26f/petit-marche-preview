@@ -1,0 +1,1160 @@
+[
+  {
+    "name": "desktop",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 131,
+            "y": 1489.5625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1489.5625,
+            "right": 707,
+            "bottom": 2437.25,
+            "left": 131
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 733,
+            "y": 1489.5625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1489.5625,
+            "right": 1309,
+            "bottom": 2437.25,
+            "left": 733
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-640.webp",
+          "rect": {
+            "x": 130,
+            "y": 3277.9375,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3277.9375,
+            "right": 504.65625,
+            "bottom": 3558.921875,
+            "left": 130
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 532.65625,
+            "y": 3277.9375,
+            "width": 374.671875,
+            "height": 281,
+            "top": 3277.9375,
+            "right": 907.328125,
+            "bottom": 3558.9375,
+            "left": 532.65625
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-640.webp",
+          "rect": {
+            "x": 935.328125,
+            "y": 3277.9375,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3277.9375,
+            "right": 1309.984375,
+            "bottom": 3558.921875,
+            "left": 935.328125
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 461,
+        "width": 1440,
+        "height": 480,
+        "top": 461,
+        "right": 1440,
+        "bottom": 941,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 64,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 1043.390625,
+            "width": 1180,
+            "height": 153.59375,
+            "top": 1043.390625,
+            "right": 1310,
+            "bottom": 1196.984375,
+            "left": 130
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 1411.765625,
+            "width": 1180,
+            "height": 52.796875,
+            "top": 1411.765625,
+            "right": 1310,
+            "bottom": 1464.5625,
+            "left": 130
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 756,
+            "y": 2685.171875,
+            "width": 554,
+            "height": 105.59375,
+            "top": 2685.171875,
+            "right": 1310,
+            "bottom": 2790.765625,
+            "left": 756
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 3193.140625,
+            "width": 538.484375,
+            "height": 52.796875,
+            "top": 3193.140625,
+            "right": 668.484375,
+            "bottom": 3245.9375,
+            "left": 130
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 3898.890625,
+            "width": 554,
+            "height": 52.796875,
+            "top": 3898.890625,
+            "right": 684,
+            "bottom": 3951.6875,
+            "left": 130
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  },
+  {
+    "name": "desktop",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 131,
+            "y": 1489.5625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1489.5625,
+            "right": 707,
+            "bottom": 2437.25,
+            "left": 131
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 733,
+            "y": 1489.5625,
+            "width": 576,
+            "height": 947.6875,
+            "top": 1489.5625,
+            "right": 1309,
+            "bottom": 2437.25,
+            "left": 733
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-640.webp",
+          "rect": {
+            "x": 130,
+            "y": 3277.9375,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3277.9375,
+            "right": 504.65625,
+            "bottom": 3558.921875,
+            "left": 130
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 532.65625,
+            "y": 3277.9375,
+            "width": 374.671875,
+            "height": 281,
+            "top": 3277.9375,
+            "right": 907.328125,
+            "bottom": 3558.9375,
+            "left": 532.65625
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-640.webp",
+          "rect": {
+            "x": 935.328125,
+            "y": 3277.9375,
+            "width": 374.65625,
+            "height": 280.984375,
+            "top": 3277.9375,
+            "right": 1309.984375,
+            "bottom": 3558.921875,
+            "left": 935.328125
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 461,
+        "width": 1440,
+        "height": 480,
+        "top": 461,
+        "right": 1440,
+        "bottom": 941,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 64,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 1043.390625,
+            "width": 1180,
+            "height": 153.59375,
+            "top": 1043.390625,
+            "right": 1310,
+            "bottom": 1196.984375,
+            "left": 130
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 1411.765625,
+            "width": 1180,
+            "height": 52.796875,
+            "top": 1411.765625,
+            "right": 1310,
+            "bottom": 1464.5625,
+            "left": 130
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 756,
+            "y": 2685.171875,
+            "width": 554,
+            "height": 105.59375,
+            "top": 2685.171875,
+            "right": 1310,
+            "bottom": 2790.765625,
+            "left": 756
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 3193.140625,
+            "width": 538.484375,
+            "height": 52.796875,
+            "top": 3193.140625,
+            "right": 668.484375,
+            "bottom": 3245.9375,
+            "left": 130
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 44,
+          "weight": "400",
+          "rect": {
+            "x": 130,
+            "y": 3898.890625,
+            "width": 554,
+            "height": 52.796875,
+            "top": 3898.890625,
+            "right": 684,
+            "bottom": 3951.6875,
+            "left": 130
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1252.734375,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1252.734375,
+            "right": 391,
+            "bottom": 1861.6875,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1932.6875,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1932.6875,
+            "right": 391,
+            "bottom": 2541.640625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 3577.21875,
+            "width": 372,
+            "height": 279,
+            "top": 3577.21875,
+            "right": 392,
+            "bottom": 3856.21875,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-768.webp",
+          "rect": {
+            "x": 20,
+            "y": 3979.796875,
+            "width": 372,
+            "height": 279,
+            "top": 3979.796875,
+            "right": 392,
+            "bottom": 4258.796875,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 4409.5625,
+            "width": 372,
+            "height": 279,
+            "top": 4409.5625,
+            "right": 392,
+            "bottom": 4688.5625,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 390,
+        "width": 412,
+        "height": 309,
+        "top": 390,
+        "right": 412,
+        "bottom": 699,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 38,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 777.390625,
+            "width": 372,
+            "height": 136.78125,
+            "top": 777.390625,
+            "right": 392,
+            "bottom": 914.171875,
+            "left": 20
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 1189.34375,
+            "width": 372,
+            "height": 38.390625,
+            "top": 1189.34375,
+            "right": 392,
+            "bottom": 1227.734375,
+            "left": 20
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3016.03125,
+            "width": 372,
+            "height": 76.78125,
+            "top": 3016.03125,
+            "right": 392,
+            "bottom": 3092.8125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3468.4375,
+            "width": 372,
+            "height": 76.78125,
+            "top": 3468.4375,
+            "right": 392,
+            "bottom": 3545.21875,
+            "left": 20
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 5008.3125,
+            "width": 372,
+            "height": 38.390625,
+            "top": 5008.3125,
+            "right": 392,
+            "bottom": 5046.703125,
+            "left": 20
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  },
+  {
+    "name": "android",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1252.734375,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1252.734375,
+            "right": 391,
+            "bottom": 1861.6875,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-1200.webp",
+          "rect": {
+            "x": 21,
+            "y": 1932.6875,
+            "width": 370,
+            "height": 608.953125,
+            "top": 1932.6875,
+            "right": 391,
+            "bottom": 2541.640625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 3577.21875,
+            "width": 372,
+            "height": 279,
+            "top": 3577.21875,
+            "right": 392,
+            "bottom": 3856.21875,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-768.webp",
+          "rect": {
+            "x": 20,
+            "y": 3979.796875,
+            "width": 372,
+            "height": 279,
+            "top": 3979.796875,
+            "right": 392,
+            "bottom": 4258.796875,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-960.webp",
+          "rect": {
+            "x": 20,
+            "y": 4409.5625,
+            "width": 372,
+            "height": 279,
+            "top": 4409.5625,
+            "right": 392,
+            "bottom": 4688.5625,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 390,
+        "width": 412,
+        "height": 309,
+        "top": 390,
+        "right": 412,
+        "bottom": 699,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 38,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 777.390625,
+            "width": 372,
+            "height": 136.78125,
+            "top": 777.390625,
+            "right": 392,
+            "bottom": 914.171875,
+            "left": 20
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 1189.34375,
+            "width": 372,
+            "height": 38.390625,
+            "top": 1189.34375,
+            "right": 392,
+            "bottom": 1227.734375,
+            "left": 20
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3016.03125,
+            "width": 372,
+            "height": 76.78125,
+            "top": 3016.03125,
+            "right": 392,
+            "bottom": 3092.8125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3468.4375,
+            "width": 372,
+            "height": 76.78125,
+            "top": 3468.4375,
+            "right": 392,
+            "bottom": 3545.21875,
+            "left": 20
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 5008.3125,
+            "width": 372,
+            "height": 38.390625,
+            "top": 5008.3125,
+            "right": 392,
+            "bottom": 5046.703125,
+            "left": 20
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  },
+  {
+    "name": "small-phone",
+    "base": "",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1254.65625,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1254.65625,
+            "right": 339,
+            "bottom": 1777.859375,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1848.859375,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1848.859375,
+            "right": 339,
+            "bottom": 2372.0625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/salmon-bagel-final-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 3397.53125,
+            "width": 320,
+            "height": 240,
+            "top": 3397.53125,
+            "right": 340,
+            "bottom": 3637.53125,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 20,
+            "y": 3761.109375,
+            "width": 320,
+            "height": 240,
+            "top": 3761.109375,
+            "right": 340,
+            "bottom": 4001.109375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/assets/images/optimized/strawberry-tarts-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 4151.875,
+            "width": 320,
+            "height": 240,
+            "top": 4151.875,
+            "right": 340,
+            "bottom": 4391.875,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 356.4375,
+        "width": 360,
+        "height": 270,
+        "top": 356.4375,
+        "right": 360,
+        "bottom": 626.4375,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 38,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 704.828125,
+            "width": 320,
+            "height": 182.375,
+            "top": 704.828125,
+            "right": 340,
+            "bottom": 887.203125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 1191.265625,
+            "width": 320,
+            "height": 38.390625,
+            "top": 1191.265625,
+            "right": 340,
+            "bottom": 1229.65625,
+            "left": 20
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 2807.453125,
+            "width": 320,
+            "height": 76.78125,
+            "top": 2807.453125,
+            "right": 340,
+            "bottom": 2884.234375,
+            "left": 20
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3288.75,
+            "width": 320,
+            "height": 76.78125,
+            "top": 3288.75,
+            "right": 340,
+            "bottom": 3365.53125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 4711.625,
+            "width": 320,
+            "height": 38.390625,
+            "top": 4711.625,
+            "right": 340,
+            "bottom": 4750.015625,
+            "left": 20
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  },
+  {
+    "name": "small-phone",
+    "base": "/petit-marche-preview",
+    "layout": {
+      "overflow": false,
+      "white": "rgb(255, 255, 255)",
+      "sections": [
+        "intro wrap",
+        "menu",
+        "about",
+        "market",
+        "visit"
+      ],
+      "cls": 0,
+      "pages": [
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-1-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1254.65625,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1254.65625,
+            "right": 339,
+            "bottom": 1777.859375,
+            "left": 21
+          }
+        },
+        {
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/menu/page-2-640.webp",
+          "rect": {
+            "x": 21,
+            "y": 1848.859375,
+            "width": 318,
+            "height": 523.203125,
+            "top": 1848.859375,
+            "right": 339,
+            "bottom": 2372.0625,
+            "left": 21
+          }
+        }
+      ],
+      "cards": [
+        {
+          "title": "Bagel",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/salmon-bagel-final-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 3397.53125,
+            "width": 320,
+            "height": 240,
+            "top": 3397.53125,
+            "right": 340,
+            "bottom": 3637.53125,
+            "left": 20
+          }
+        },
+        {
+          "title": "Espresso bar",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/iced-coffee-final-480.webp",
+          "rect": {
+            "x": 20,
+            "y": 3761.109375,
+            "width": 320,
+            "height": 240,
+            "top": 3761.109375,
+            "right": 340,
+            "bottom": 4001.109375,
+            "left": 20
+          }
+        },
+        {
+          "title": "Pastries",
+          "src": "http://127.0.0.1:8032/petit-marche-preview/assets/images/optimized/strawberry-tarts-320.webp",
+          "rect": {
+            "x": 20,
+            "y": 4151.875,
+            "width": 320,
+            "height": 240,
+            "top": 4151.875,
+            "right": 340,
+            "bottom": 4391.875,
+            "left": 20
+          }
+        }
+      ],
+      "banner": {
+        "x": 0,
+        "y": 356.4375,
+        "width": 360,
+        "height": 270,
+        "top": 356.4375,
+        "right": 360,
+        "bottom": 626.4375,
+        "left": 0
+      }
+    },
+    "typography": {
+      "headings": [
+        {
+          "text": "Your neighborhood stopon Aspen Avenue.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 38,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 704.828125,
+            "width": 320,
+            "height": 182.375,
+            "top": 704.828125,
+            "right": 340,
+            "bottom": 887.203125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Menu",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 1191.265625,
+            "width": 320,
+            "height": 38.390625,
+            "top": 1191.265625,
+            "right": 340,
+            "bottom": 1229.65625,
+            "left": 20
+          }
+        },
+        {
+          "text": "A market witha café soul.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 2807.453125,
+            "width": 320,
+            "height": 76.78125,
+            "top": 2807.453125,
+            "right": 340,
+            "bottom": 2884.234375,
+            "left": 20
+          }
+        },
+        {
+          "text": "Coffee, food & provisions.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 3288.75,
+            "width": 320,
+            "height": 76.78125,
+            "top": 3288.75,
+            "right": 340,
+            "bottom": 3365.53125,
+            "left": 20
+          }
+        },
+        {
+          "text": "Come by.",
+          "font": "Knewave, \"Courier New\", Courier, monospace",
+          "color": "rgb(255, 78, 0)",
+          "size": 32,
+          "weight": "400",
+          "rect": {
+            "x": 20,
+            "y": 4711.625,
+            "width": 320,
+            "height": 38.390625,
+            "top": 4711.625,
+            "right": 340,
+            "bottom": 4750.015625,
+            "left": 20
+          }
+        }
+      ],
+      "body": "\"Courier New\", Courier, monospace",
+      "bodyColor": "rgb(17, 17, 17)",
+      "nav": "\"Courier New\", Courier, monospace",
+      "card": "\"Courier New\", Courier, monospace",
+      "fontLoaded": true
+    },
+    "errors": []
+  }
+]

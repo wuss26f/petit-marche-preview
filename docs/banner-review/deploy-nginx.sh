@@ -15,14 +15,14 @@ sudo nginx -t
 # A full backup preserves the existing production files, ownership and modes.
 sudo cp -a -- "$live" "$backup"
 sudo install -d -m 755 "$stage"
-# Derive an exact runtime manifest from both pages, previews, PDF and lightbox hrefs.
+# Derive an exact runtime manifest from homepage assets and the /menu/ redirect fallback.
 # Includes responsive pastry-tray banner and bagel, coffee and tart card sources.
 # CSS has no url() dependencies; fonts are system Courier. No .nojekyll is needed by Nginx.
 python3 - <<'PY' > /tmp/petit-marche-runtime-files.txt
 import re
 from pathlib import Path
 html=Path('index.html').read_text() + Path('menu/index.html').read_text()
-files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/main.js','js/menu.js'}
+files={'index.html','menu/index.html','css/styles.css','css/menu.css','js/menu.js'}
 files.update(re.findall(r'assets/[A-Za-z0-9_./-]+\.(?:webp|png|jpg|pdf)',html))
 for file in sorted(files):
     assert Path(file).is_file(), file

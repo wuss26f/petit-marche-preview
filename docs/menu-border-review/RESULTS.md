@@ -1,0 +1,9 @@
+# Delicate hand-drawn menu frame
+
+No pending border PR or remote border branch existed when inspected, so this change is a focused review branch from current main 95ddc88. The original menu artwork, all page preview assets, PDF, HTML, JavaScript and other styles remain unchanged.
+
+css/menu.css changes only the preview frame: 1px black (#111) inner border and a separate single orange outline outside it. An inline SVG path uses the existing logo orange #ff4e00 at 28% opacity, a 1.1px non-scaling stroke, rounded joins and gentle curved variation around the edges. The outline has no animation, distortion filters, jagged texture, raster assets or external requests. It is absolutely positioned outside the frame and pointer-events:none, so it neither changes layout nor obstructs reading or interaction. The approved Petit Marché logo was visually inspected as the style reference.
+
+Verification: node docs/menu-border-review/verify.cjs. Desktop 1440px, Pixel 7 Android Chromium emulation 412px/DPR2 and 360px phone, at root and GitHub Pages project paths. Checks include both menu pages, aligned desktop columns/mobile stacking, original page proportions, black inner border, SVG/pointer-event/static outline, zero initial CLS, white backgrounds, no overflow/failed assets/JS errors, keyboard enlargement, zoom +/-/Fit, scrolling, Escape/close, focus containment/return, original PDF hash/open/download, navigation and /menu/ fallback including JavaScript disabled. Android is emulated, not a physical handset. Desktop and Android close-ups/menu-section screenshots visually reviewed. The outline stays outside the artwork with delicate spacing.
+
+No new runtime files: the SVG is embedded in the existing css/menu.css already included by the cp deployment manifest. No PDF or image files changed. No merge, deployment or VPS access performed.
